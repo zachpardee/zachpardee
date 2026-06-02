@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Zach Pardee
 
-<!--
-**zachpardee/zachpardee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior QA Automation Engineer with 10+ years of experience in software quality assurance and test automation.
 
-Here are some ideas to get you started:
+## Core Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Selenium WebDriver
+- C# / .NET
+- JavaScript
+- TypeScript
+- Azure DevOps
+- GraphQL API Testing
+- Kubernetes
+- CI/CD Pipelines
+- Agile / Scrum
+
+## Professional Background
+
+I specialize in designing and maintaining automated testing frameworks, API testing solutions, and CI/CD-integrated quality assurance processes for enterprise software applications.
+
+My experience includes building scalable automation solutions, improving test coverage, reducing manual testing effort, and supporting reliable software releases across large development teams.
+
+## Current Focus
+
+- Test Automation
+- Quality Engineering
+- API Testing
+- CI/CD Integration
+- Modern Automation Frameworks
+
+## Connect With Me
+
+LinkedIn:
+linkedin.com/in/williamzpardee
